@@ -1,5 +1,92 @@
 ---
-title: "Untitled"
-format: html
+title: "ITP-Shopify Store - Assignment 5 - Storefront Design and Customer Experience"
+author: "Daisy Hernandez"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute: 
+  freeze: auto
 ---
 
+```{r}
+#| label: setup
+#| include: false
+library(gt)
+library(gtExtras)
+```
+
+# Introduction
+
+This report documents storefront design improvements made to my practice Shopify store, **CPP Farm Store**, covering the homepage, two product pages, and one collection page, building on the product catalog and collections/navigation work from Assignments 3 and 4[^1].
+
+[^1]: Customer experience improvements are summarized in @sec-cx-features.
+
+# Homepage Improvement Evidence
+
+![Improved CPP Farm Store homepage](images/homepage-improved.png)
+
+The homepage was updated to clearly communicate what the store sells and to guide customers toward the four collections (Fresh Produce, Garden & Plants, Pantry & Gifts, Dairy & Eggs) rather than leaving them to search the full catalog unguided.
+
+# Product Page Improvement Evidence
+
+::: {.panel-tabset}
+
+## Farm Fresh Veggie Box
+
+![Improved Farm Fresh Veggie Box product page](images/product-page-veggie-box.png)
+
+## Local Wildflower Honey
+
+![Improved Local Wildflower Honey product page](images/product-page-honey.png)
+
+:::
+
+# Collection Page Improvement Evidence
+
+![Improved Fresh Produce collection page](images/collection-page-fresh-produce.png)
+
+
+# Customer Experience Features {#sec-cx-features}
+
+At least three customer experience improvements were made across the store:
+
+```{r}
+#| label: tbl-cx-features
+#| tbl-cap: "Customer experience improvements made to CPP Farm Store"
+data.frame(
+  Improvement = c("Homepage sections with clear calls to action",
+                   "Improved product descriptions",
+                   "Collection links featured on the homepage"),
+  `What Changed` = c("Added a hero banner and a \"Shop by Category\" section linking directly to the four collections",
+                      "Rewrote product descriptions to explain what each item is and why a customer would want it, not just list the item",
+                      "Added direct links/buttons from the homepage to each collection so customers can jump straight to the category they want"),
+  check.names = FALSE
+) |>
+  gt() |>
+  gt_theme_538()
+```
+
+As shown in @tbl-cx-features, the changes focus on reducing the number of steps between a customer landing on the homepage and finding a relevant product, rather than adding purely decorative elements.
+
+# Customer Journey Reflection
+
+A customer landing on the CPP Farm Store homepage first sees a hero section that communicates the store sells fresh, local farm goods, followed by a "Shop by Category" section with direct links to Fresh Produce, Garden & Plants, Pantry & Gifts, and Dairy & Eggs. From there, a customer who already knows what they want (for example, produce) can click directly into that collection page, see only the two to four relevant products, and open a product page that clearly states the price, description, and stock. A customer who is only browsing can instead scroll the homepage for inspiration before choosing a collection. In both cases, the customer reaches a specific product page within two clicks of landing on the homepage, which keeps the path from discovery to a potential add-to-cart short and low-friction.
+
+# CPP Farm Store Application Reflection
+
+Improving this practice storefront highlighted a few things the real CPP Farm Store should consider when designing its own online store. The homepage should immediately communicate what the store sells and who it's for, since a first-time online visitor doesn't have the context a first-time in-person visitor gets just from walking past the physical location. Clear calls to action linking to major categories, similar to the "Shop by Category" section added here, would help both regular customers who already know what they want and new visitors who are still exploring. Product pages should lean on the same clear, benefit-focused descriptions used in this practice catalog, since online shoppers can't pick up and inspect a product the way they can in person. Finally, since CPP Farm Store's products are seasonal and sometimes limited, the storefront design should make it easy to update featured products and homepage messaging quickly, so the site stays accurate and doesn't advertise something no longer in stock.
+
+# Appendix 
+
+- GitHub Repository: [add your repo URL here]
+- GitHub Pages Site: [add your published site URL here]
